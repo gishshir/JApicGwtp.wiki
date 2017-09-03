@@ -12,3 +12,5 @@ Responsive web application build with
 Client-server application - Firefox, Chrome 
 
 **demo**: http://www.tsadeoapp.info/JApiGwtp/
+
+![snapshot](http://www.tsadeo.fr/images/p022_1_01.jpg)
